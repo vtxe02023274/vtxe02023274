@@ -126,6 +126,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [mini-software/MiniExcel#1076](https://github.com/mini-software/MiniExcel/pull/1076) (merged): the exception for too many empty cells in a range names `OpenXmlConfiguration.MaxSynthesizedCells` and how to turn it off, and the limit is documented in the README and upgrade notes
 - [perpetualKid/GetText.NET#63](https://github.com/perpetualKid/GetText.NET/pull/63) (merged): plural rules give <, >, <= and >= higher precedence than == and != like GNU gettext, so 3 != 2 < 1 evaluates to 1 instead of 0
 - [Hexagon/croner-rust#99](https://github.com/Hexagon/croner-rust/pull/99) (merged): cron descriptions of a stepped year range name its years, so 2024-2030/2 reads "every 2 years from 2024 to 2030" instead of dropping the range
+- [RevenantX/LiteNetLib#627](https://github.com/RevenantX/LiteNetLib/pull/627) (merged): NetPacketProcessor writes a null array of nested, INetSerializable or delegate-registered types as an empty array instead of throwing NullReferenceException
 
 ### Tech stack
 
@@ -213,6 +214,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [mini-software/MiniExcel#1076](https://github.com/mini-software/MiniExcel/pull/1076)（已合併）：.NET Excel／CSV 讀寫庫，範圍內空儲存格太多時丟出的例外會寫出控制它的 `OpenXmlConfiguration.MaxSynthesizedCells` 和關閉方法，README 與升級說明也補上這個上限
 - [perpetualKid/GetText.NET#63](https://github.com/perpetualKid/GetText.NET/pull/63)（已合併）：.NET gettext 翻譯庫，複數規則的比較運算（<、>、<=、>=）優先於 == 與 !=，跟 GNU gettext 一致，3 != 2 < 1 得 1 不再得 0
 - [Hexagon/croner-rust#99](https://github.com/Hexagon/croner-rust/pull/99)（已合併）：Rust cron 解析庫，帶步長的年份範圍會描述出年份，2024-2030/2 說成「every 2 years from 2024 to 2030」，不再丟掉範圍
+- [RevenantX/LiteNetLib#627](https://github.com/RevenantX/LiteNetLib/pull/627)（已合併）：C# 可靠 UDP 網路庫，NetPacketProcessor 遇到巢狀型別、INetSerializable 或自訂讀寫型別的 null 陣列時寫成空陣列，不再丟 NullReferenceException
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
