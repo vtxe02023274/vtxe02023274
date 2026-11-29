@@ -131,6 +131,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [yhirose/cpp-httplib#2702](https://github.com/yhirose/cpp-httplib/pull/2702) (merged): the Digest auth client matches challenge parameter names case-insensitively, so `Realm`, `Nonce` or `Algorithm=SHA-256` are no longer ignored, which made the client give up or fall back to MD5
 - [ncalc/ncalc#656](https://github.com/ncalc/ncalc/pull/656) (merged): an escaped backslash before `u` stays a literal backslash, so `'C:\\users\\u0041'` evaluates to `C:\users\u0041` again instead of `C:\usersA`, and serialized strings with such text parse back
 - [RevenantX/LiteNetLib#628](https://github.com/RevenantX/LiteNetLib/pull/628) (merged): NetSerializer throws when a nested-type array or list has more than 65535 elements instead of writing a wrapped count and every element, which shifted all following fields on the reading side
+- [perpetualKid/GetText.NET#64](https://github.com/perpetualKid/GetText.NET/pull/64) (merged): plural rules with tokens left after the expression, such as `n 1` or `n != 1)`, are rejected instead of silently cut short, and a .mo file with an invalid rule leaves the catalog unchanged instead of half loaded
 
 ### Tech stack
 
@@ -223,6 +224,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [yhirose/cpp-httplib#2702](https://github.com/yhirose/cpp-httplib/pull/2702)（已合併）：C++ 單檔 HTTP 函式庫，Digest 驗證的 challenge 參數名稱不分大小寫，`Realm`、`Nonce`、`Algorithm=SHA-256` 這類寫法不再被忽略，客戶端不會因此放棄或退回 MD5
 - [ncalc/ncalc#656](https://github.com/ncalc/ncalc/pull/656)（已合併）：.NET 運算式求值庫，跳脫的反斜線後面接 `u` 時保持原樣，`'C:\\users\\u0041'` 重新得到 `C:\users\u0041`，不再被解成 `C:\usersA`，含這類文字的字串序列化後也能再解析回來
 - [RevenantX/LiteNetLib#628](https://github.com/RevenantX/LiteNetLib/pull/628)（已合併）：C# 可靠 UDP 網路庫，NetSerializer 遇到超過 65535 個元素的巢狀型別陣列或清單時丟出例外，不再寫入截斷後的數量卻寫出全部元素，讓讀端後面的欄位錯位
+- [perpetualKid/GetText.NET#64](https://github.com/perpetualKid/GetText.NET/pull/64)（已合併）：.NET gettext 翻譯庫，複數規則在運算式之後還有多餘內容（例如 `n 1`、`n != 1)`）時直接報錯，不再默默截斷；規則無效的 .mo 檔載入失敗時翻譯目錄維持原狀，不再只載入一半
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
