@@ -128,6 +128,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [Hexagon/croner-rust#99](https://github.com/Hexagon/croner-rust/pull/99) (merged): cron descriptions of a stepped year range name its years, so 2024-2030/2 reads "every 2 years from 2024 to 2030" instead of dropping the range
 - [RevenantX/LiteNetLib#627](https://github.com/RevenantX/LiteNetLib/pull/627) (merged): NetPacketProcessor writes a null array of nested, INetSerializable or delegate-registered types as an empty array instead of throwing NullReferenceException
 - [mini-software/MiniExcel#1080](https://github.com/mini-software/MiniExcel/pull/1080) (merged): template fill keeps merged ranges whose top-left cell has no `<c>` element, such as blank cells written by ClosedXML, instead of dropping them
+- [yhirose/cpp-httplib#2702](https://github.com/yhirose/cpp-httplib/pull/2702) (merged): the Digest auth client matches challenge parameter names case-insensitively, so `Realm`, `Nonce` or `Algorithm=SHA-256` are no longer ignored, which made the client give up or fall back to MD5
 
 ### Tech stack
 
@@ -217,6 +218,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [Hexagon/croner-rust#99](https://github.com/Hexagon/croner-rust/pull/99)（已合併）：Rust cron 解析庫，帶步長的年份範圍會描述出年份，2024-2030/2 說成「every 2 years from 2024 to 2030」，不再丟掉範圍
 - [RevenantX/LiteNetLib#627](https://github.com/RevenantX/LiteNetLib/pull/627)（已合併）：C# 可靠 UDP 網路庫，NetPacketProcessor 遇到巢狀型別、INetSerializable 或自訂讀寫型別的 null 陣列時寫成空陣列，不再丟 NullReferenceException
 - [mini-software/MiniExcel#1080](https://github.com/mini-software/MiniExcel/pull/1080)（已合併）：.NET Excel／CSV 讀寫庫，範本填值時左上角儲存格沒有 `<c>` 元素（例如 ClosedXML 寫出的空白格）的合併範圍會保留，不再被丟掉
+- [yhirose/cpp-httplib#2702](https://github.com/yhirose/cpp-httplib/pull/2702)（已合併）：C++ 單檔 HTTP 函式庫，Digest 驗證的 challenge 參數名稱不分大小寫，`Realm`、`Nonce`、`Algorithm=SHA-256` 這類寫法不再被忽略，客戶端不會因此放棄或退回 MD5
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
