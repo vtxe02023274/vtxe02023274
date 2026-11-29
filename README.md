@@ -135,6 +135,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [Hexagon/croner-rust#100](https://github.com/Hexagon/croner-rust/pull/100) (merged): cron descriptions of a list of steps use the values it matches, so */3,*/6 reads as every 3 minutes instead of listing all 20 minutes, and stepped lists covering the whole field, such as */2,1-59/2, read as every minute
 - [porsager/postgres#1356](https://github.com/porsager/postgres/pull/1356) (merged): dates before year 1 and after year 9999 are sent in the form PostgreSQL accepts (year 0044 BC, 10000), so a value read from the database can be written back
 - [fallahn/tmxlite#192](https://github.com/fallahn/tmxlite/pull/192) (merged): template instances keep their own rotation, visibility, tile and text even when the value equals the default, like Tiled, so an instance can undo a template's rotation or hidden flag
+- [Thraka/SadConsole#384](https://github.com/Thraka/SadConsole/pull/384) (merged): lowering a ScrollBar's maximum clamps its value, so removing items from a ListBox scrolled to the bottom no longer throws IndexOutOfRangeException
 
 ### Tech stack
 
@@ -231,6 +232,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [Hexagon/croner-rust#100](https://github.com/Hexagon/croner-rust/pull/100)（已合併）：Rust cron 解析庫，多個步長組成的清單依實際符合的值描述，*/3,*/6 說成每 3 分鐘，不再列出 20 個分鐘；涵蓋整個欄位的步長清單（例如 */2,1-59/2）說成每分鐘
 - [porsager/postgres#1356](https://github.com/porsager/postgres/pull/1356)（已合併）：Node.js PostgreSQL 驅動，西元 1 年以前和 9999 年以後的日期改用 PostgreSQL 接受的寫法送出（例如 0044 BC、10000），從資料庫讀出的值可以原樣寫回
 - [fallahn/tmxlite#192](https://github.com/fallahn/tmxlite/pull/192)（已合併）：C++ Tiled 地圖讀取庫，範本實例自己設的旋轉、顯示、圖塊和文字即使等於預設值也會保留，跟 Tiled 一致，實例可以取消範本的旋轉或隱藏
+- [Thraka/SadConsole#384](https://github.com/Thraka/SadConsole/pull/384)（已合併）：C# 文字介面遊戲引擎，ScrollBar 的最大值調低時會把目前值一起夾回範圍內，捲到底的 ListBox 移除項目不再丟 IndexOutOfRangeException
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
