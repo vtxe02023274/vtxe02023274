@@ -136,6 +136,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [porsager/postgres#1356](https://github.com/porsager/postgres/pull/1356) (merged): dates before year 1 and after year 9999 are sent in the form PostgreSQL accepts (year 0044 BC, 10000), so a value read from the database can be written back
 - [fallahn/tmxlite#192](https://github.com/fallahn/tmxlite/pull/192) (merged): template instances keep their own rotation, visibility, tile and text even when the value equals the default, like Tiled, so an instance can undo a template's rotation or hidden flag
 - [Thraka/SadConsole#384](https://github.com/Thraka/SadConsole/pull/384) (merged): lowering a ScrollBar's maximum clamps its value, so removing items from a ListBox scrolled to the bottom no longer throws IndexOutOfRangeException
+- [fallahn/tmxlite#193](https://github.com/fallahn/tmxlite/pull/193) (merged): image collection tiles that use only part of their image (Tiled 1.9+) read their sub-rectangle position and size instead of the whole image
 
 ### Tech stack
 
@@ -233,6 +234,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [porsager/postgres#1356](https://github.com/porsager/postgres/pull/1356)（已合併）：Node.js PostgreSQL 驅動，西元 1 年以前和 9999 年以後的日期改用 PostgreSQL 接受的寫法送出（例如 0044 BC、10000），從資料庫讀出的值可以原樣寫回
 - [fallahn/tmxlite#192](https://github.com/fallahn/tmxlite/pull/192)（已合併）：C++ Tiled 地圖讀取庫，範本實例自己設的旋轉、顯示、圖塊和文字即使等於預設值也會保留，跟 Tiled 一致，實例可以取消範本的旋轉或隱藏
 - [Thraka/SadConsole#384](https://github.com/Thraka/SadConsole/pull/384)（已合併）：C# 文字介面遊戲引擎，ScrollBar 的最大值調低時會把目前值一起夾回範圍內，捲到底的 ListBox 移除項目不再丟 IndexOutOfRangeException
+- [fallahn/tmxlite#193](https://github.com/fallahn/tmxlite/pull/193)（已合併）：C++ Tiled 地圖讀取庫，圖片集合中只用圖片一部分的圖塊（Tiled 1.9 起）改讀它自己的子矩形位置和大小，不再當成整張圖
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
