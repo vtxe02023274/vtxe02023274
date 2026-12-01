@@ -140,6 +140,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [perpetualKid/GetText.NET#65](https://github.com/perpetualKid/GetText.NET/pull/65) (merged): the extractor writes an interpolation's alignment the way it is formatted at run time, so `$"{x, 10}"` is extracted as `{0,10}` and finds its translation, and a nested interpolated string no longer lends its alignment or format to the outer one
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703) (merged): a Range request skips the ranges that start past the end of the content and answers 206 with the rest, as RFC 9110 says, instead of rejecting the whole set with 416
 - [porsager/postgres#1363](https://github.com/porsager/postgres/pull/1363) (merged): a `max_pipeline` below 1 is read as 1, so with `max_pipeline: 0` (the v3 way to turn pipelining off) queries waiting for a connection are sent instead of hanging forever
+- [fallahn/tmxlite#194](https://github.com/fallahn/tmxlite/pull/194) (merged): the legacy `terrain` attribute of a tile keeps its empty corners, so values such as `0,,,` or `,,0,` read as four corners with -1 for the empty ones instead of shifting into the wrong places
 
 ### Tech stack
 
@@ -241,6 +242,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [perpetualKid/GetText.NET#65](https://github.com/perpetualKid/GetText.NET/pull/65)（已合併）：.NET gettext 翻譯庫，抽取器寫出的插值對齊寫法跟執行時一致，`$"{x, 10}"` 抽成 `{0,10}`，翻譯查得到；外層插值也不再誤用巢狀插值字串的對齊和格式
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703)（已合併）：C++ 單檔 HTTP 函式庫，Range 請求略過起點超出內容長度的範圍，其餘照 RFC 9110 回 206，不再整組回 416
 - [porsager/postgres#1363](https://github.com/porsager/postgres/pull/1363)（已合併）：Node.js PostgreSQL 驅動，`max_pipeline` 小於 1 時當成 1，沿用 v3 寫法設成 0 的人，等連線的查詢會送出，不再永遠卡住
+- [fallahn/tmxlite#194](https://github.com/fallahn/tmxlite/pull/194)（已合併）：C++ Tiled 地圖讀取庫，舊版圖塊 `terrain` 屬性的空角落改讀成 -1，`0,,,`、`,,0,` 這類寫法不再把角落錯位
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
