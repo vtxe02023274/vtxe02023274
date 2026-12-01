@@ -149,6 +149,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [phaserjs/phaser#7408](https://github.com/phaserjs/phaser/pull/7408) (merged): `createFromObjects` places objects on isometric maps where Tiled shows them, for any tile ratio, with tile objects anchored at their bottom center
 - [phaserjs/phaser#7409](https://github.com/phaserjs/phaser/pull/7409) (merged): `getTilesWithinShape` works on isometric layers, testing each tile's diamond instead of returning an empty list
 - [chickensoft-games/GodotEnv#316](https://github.com/chickensoft-games/GodotEnv/pull/316) (merged): installs Godot 4.8 and newer on macOS, which ship separate arm64 and x86_64 editors instead of a universal build
+- [porsager/postgres#1365](https://github.com/porsager/postgres/pull/1365) (merged): a helper in a `set` or `select` list builds after an earlier item that uses `case`, `and`, `is`, `left()` or `filter (...)`, instead of throwing `x.replace is not a function`
 
 ### Tech stack
 
@@ -259,6 +260,7 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [phaserjs/phaser#7408](https://github.com/phaserjs/phaser/pull/7408)（已合併）：HTML5 遊戲引擎，等角地圖的 `createFromObjects` 照 Tiled 的位置放物件，任何圖塊比例都對，圖塊物件以底部中心對齊
 - [phaserjs/phaser#7409](https://github.com/phaserjs/phaser/pull/7409)（已合併）：HTML5 遊戲引擎，`getTilesWithinShape` 支援等角圖層，逐格用菱形判斷，不再回傳空陣列
 - [chickensoft-games/GodotEnv#316](https://github.com/chickensoft-games/GodotEnv/pull/316)（已合併）：Godot 版本管理工具，macOS 上可安裝 4.8 起分 arm64、x86_64 兩版、不再有 universal 版的 Godot
+- [porsager/postgres#1365](https://github.com/porsager/postgres/pull/1365)（已合併）：Node.js PostgreSQL 驅動，`set`、`select` 清單前面的項目用了 `case`、`and`、`is`、`left()` 或 `filter (...)` 時，後面的輔助函式照常組出 SQL，不再丟 `x.replace is not a function`
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
