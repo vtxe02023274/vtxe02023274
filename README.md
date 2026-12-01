@@ -141,6 +141,14 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703) (merged): a Range request skips the ranges that start past the end of the content and answers 206 with the rest, as RFC 9110 says, instead of rejecting the whole set with 416
 - [porsager/postgres#1363](https://github.com/porsager/postgres/pull/1363) (merged): a `max_pipeline` below 1 is read as 1, so with `max_pipeline: 0` (the v3 way to turn pipelining off) queries waiting for a connection are sent instead of hanging forever
 - [fallahn/tmxlite#194](https://github.com/fallahn/tmxlite/pull/194) (merged): the legacy `terrain` attribute of a tile keeps its empty corners, so values such as `0,,,` or `,,0,` read as four corners with -1 for the empty ones instead of shifting into the wrong places
+- [phaserjs/phaser#7401](https://github.com/phaserjs/phaser/pull/7401) (merged): BitmapText and DynamicBitmapText round their glyph vertices like other game objects, so text at fractional positions is sharp with `roundPixels: true`
+- [phaserjs/phaser#7403](https://github.com/phaserjs/phaser/pull/7403) (merged): a tile with `flipY` on a WebGL tilemap layer is flipped in place instead of being drawn off to the side
+- [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404) (merged): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
+- [phaserjs/phaser#7406](https://github.com/phaserjs/phaser/pull/7406) (merged): the camera's `worldView` uses the camera origin, so with zoom and an origin other than 0.5 culling works on the area that is actually rendered
+- [phaserjs/phaser#7407](https://github.com/phaserjs/phaser/pull/7407) (merged): a nested Container drawn after a sibling with its own blend mode no longer picks up that blend mode
+- [phaserjs/phaser#7408](https://github.com/phaserjs/phaser/pull/7408) (merged): `createFromObjects` places objects on isometric maps where Tiled shows them, for any tile ratio, with tile objects anchored at their bottom center
+- [phaserjs/phaser#7409](https://github.com/phaserjs/phaser/pull/7409) (merged): `getTilesWithinShape` works on isometric layers, testing each tile's diamond instead of returning an empty list
+- [chickensoft-games/GodotEnv#316](https://github.com/chickensoft-games/GodotEnv/pull/316) (merged): installs Godot 4.8 and newer on macOS, which ship separate arm64 and x86_64 editors instead of a universal build
 
 ### Tech stack
 
@@ -243,6 +251,14 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703)（已合併）：C++ 單檔 HTTP 函式庫，Range 請求略過起點超出內容長度的範圍，其餘照 RFC 9110 回 206，不再整組回 416
 - [porsager/postgres#1363](https://github.com/porsager/postgres/pull/1363)（已合併）：Node.js PostgreSQL 驅動，`max_pipeline` 小於 1 時當成 1，沿用 v3 寫法設成 0 的人，等連線的查詢會送出，不再永遠卡住
 - [fallahn/tmxlite#194](https://github.com/fallahn/tmxlite/pull/194)（已合併）：C++ Tiled 地圖讀取庫，舊版圖塊 `terrain` 屬性的空角落改讀成 -1，`0,,,`、`,,0,` 這類寫法不再把角落錯位
+- [phaserjs/phaser#7401](https://github.com/phaserjs/phaser/pull/7401)（已合併）：HTML5 遊戲引擎，BitmapText 與 DynamicBitmapText 的字形頂點跟其他物件一樣取整，開 `roundPixels: true` 時小數座標的文字不再模糊
+- [phaserjs/phaser#7403](https://github.com/phaserjs/phaser/pull/7403)（已合併）：HTML5 遊戲引擎，WebGL 圖塊圖層上設 `flipY` 的圖塊改在原位翻轉，不再畫到旁邊
+- [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404)（已合併）：HTML5 遊戲引擎，交錯地圖的 `getTileAtWorldXY` 回傳點所在的圖塊，奇數列不再偏一格，圖塊上半部也不再落到上一列
+- [phaserjs/phaser#7406](https://github.com/phaserjs/phaser/pull/7406)（已合併）：HTML5 遊戲引擎，攝影機 `worldView` 改用攝影機原點計算，縮放且原點不是 0.5 時，裁切範圍跟實際畫面一致
+- [phaserjs/phaser#7407](https://github.com/phaserjs/phaser/pull/7407)（已合併）：HTML5 遊戲引擎，巢狀 Container 畫在自帶混合模式的兄弟物件之後，不再沿用那個混合模式
+- [phaserjs/phaser#7408](https://github.com/phaserjs/phaser/pull/7408)（已合併）：HTML5 遊戲引擎，等角地圖的 `createFromObjects` 照 Tiled 的位置放物件，任何圖塊比例都對，圖塊物件以底部中心對齊
+- [phaserjs/phaser#7409](https://github.com/phaserjs/phaser/pull/7409)（已合併）：HTML5 遊戲引擎，`getTilesWithinShape` 支援等角圖層，逐格用菱形判斷，不再回傳空陣列
+- [chickensoft-games/GodotEnv#316](https://github.com/chickensoft-games/GodotEnv/pull/316)（已合併）：Godot 版本管理工具，macOS 上可安裝 4.8 起分 arm64、x86_64 兩版、不再有 universal 版的 Godot
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
