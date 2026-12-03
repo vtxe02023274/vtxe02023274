@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-78 merged pull requests, including:
+79 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -146,6 +146,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [MapsterMapper/Mapster#1042](https://github.com/MapsterMapper/Mapster/pull/1042): negative constants and unnamed enum values stay one operand in generated code, so `(DayOfWeek)(-1)` and `(-5).ToString()` no longer turn into a subtraction or a negated string that does not compile
 - [fallahn/tmxlite#195](https://github.com/fallahn/tmxlite/pull/195): infinite maps saved with the XML layer format now load the tiles inside their `<chunk>` elements instead of coming back empty
 - [mini-software/MiniExcel#1081](https://github.com/mini-software/MiniExcel/pull/1081): `aaa`, `aaaa` (day of the week) and `e` (era year) are read as date codes, so formats such as `m/d (aaa)` and `e/m/d` return a `DateTime` instead of the serial number
+- [yhirose/cpp-httplib#2707](https://github.com/yhirose/cpp-httplib/pull/2707): `If-Range` with a date resumes a download only when the date matches the file's `Last-Modified` exactly, as RFC 9110 requires, so a file replaced by an older one is sent in full instead of as a mismatched range
 
 </details>
 
@@ -174,7 +175,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 78 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 79 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
