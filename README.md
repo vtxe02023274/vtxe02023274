@@ -152,6 +152,8 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [porsager/postgres#1365](https://github.com/porsager/postgres/pull/1365) (merged): a helper in a `set` or `select` list builds after an earlier item that uses `case`, `and`, `is`, `left()` or `filter (...)`, instead of throwing `x.replace is not a function`
 - [yhirose/cpp-httplib#2704](https://github.com/yhirose/cpp-httplib/pull/2704) (merged): a multipart part whose `filename*` carries a language tag (`UTF-8'en'%41.txt`) is accepted as RFC 8187 allows, instead of failing the whole request with 400
 - [MapsterMapper/Mapster#1042](https://github.com/MapsterMapper/Mapster/pull/1042) (merged): negative constants and unnamed enum values stay one operand in generated code, so `(DayOfWeek)(-1)` and `(-5).ToString()` no longer turn into a subtraction or a negated string that does not compile
+- [fallahn/tmxlite#195](https://github.com/fallahn/tmxlite/pull/195) (merged): infinite maps saved with the XML layer format now load the tiles inside their `<chunk>` elements instead of coming back empty
+- [mini-software/MiniExcel#1081](https://github.com/mini-software/MiniExcel/pull/1081) (merged): `aaa`, `aaaa` (day of the week) and `e` (era year) are read as date codes, so formats such as `m/d (aaa)` and `e/m/d` return a `DateTime` instead of the serial number
 
 ### Tech stack
 
@@ -265,6 +267,8 @@ Lint Tiled maps for missing files, out of range tiles, overlapping or unused til
 - [porsager/postgres#1365](https://github.com/porsager/postgres/pull/1365)（已合併）：Node.js PostgreSQL 驅動，`set`、`select` 清單前面的項目用了 `case`、`and`、`is`、`left()` 或 `filter (...)` 時，後面的輔助函式照常組出 SQL，不再丟 `x.replace is not a function`
 - [yhirose/cpp-httplib#2704](https://github.com/yhirose/cpp-httplib/pull/2704)（已合併）：C++ 單檔 HTTP 函式庫，multipart 的 `filename*` 帶語言標籤（`UTF-8'en'%41.txt`）時照 RFC 8187 接受，不再讓整個請求回 400
 - [MapsterMapper/Mapster#1042](https://github.com/MapsterMapper/Mapster/pull/1042)（已合併）：.NET 物件對應庫，負數常數與未命名的列舉值在產生的程式碼裡保持為一個運算元，`(DayOfWeek)(-1)`、`(-5).ToString()` 不再變成減法或對字串取負而編譯失敗
+- [fallahn/tmxlite#195](https://github.com/fallahn/tmxlite/pull/195)（已合併）：C++ Tiled 地圖載入庫，用 XML 圖層格式存的無限地圖會讀出 `<chunk>` 裡的圖塊，不再載入成空地圖
+- [mini-software/MiniExcel#1081](https://github.com/mini-software/MiniExcel/pull/1081)（已合併）：.NET Excel 讀寫庫，`aaa`、`aaaa`（星期）與 `e`（年號年份）當成日期碼，`m/d (aaa)`、`e/m/d` 這類格式讀出 `DateTime`，不再是序號
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
