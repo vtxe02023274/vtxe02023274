@@ -72,7 +72,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703): a Range request skips the ranges that start past the end of the content and answers 206 with the rest, as RFC 9110 says, instead of rejecting the whole set with 416
 
 <details>
-<summary>72 more</summary>
+<summary>76 more</summary>
 
 - [melonjs/melonJS#1759](https://github.com/melonjs/melonJS/pull/1759): place tile objects on isometric maps where Tiled draws them
 - [melonjs/melonJS#1766](https://github.com/melonjs/melonJS/pull/1766): project isometric collision shapes with the map tile ratio instead of a fixed 2:1
