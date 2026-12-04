@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-83 merged pull requests, including:
+84 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -72,7 +72,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703): a Range request skips the ranges that start past the end of the content and answers 206 with the rest, as RFC 9110 says, instead of rejecting the whole set with 416
 
 <details>
-<summary>77 more</summary>
+<summary>78 more</summary>
 
 - [melonjs/melonJS#1759](https://github.com/melonjs/melonJS/pull/1759): place tile objects on isometric maps where Tiled draws them
 - [melonjs/melonJS#1766](https://github.com/melonjs/melonJS/pull/1766): project isometric collision shapes with the map tile ratio instead of a fixed 2:1
@@ -151,6 +151,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [adamhathcock/sharpcompress#1514](https://github.com/adamhathcock/sharpcompress/pull/1514): `ZipArchive` reads the Unix modification time from the central directory `UT` field written by Info-ZIP, so it matches `ZipReader` instead of falling back to the local DOS time
 - [dynamicexpresso/DynamicExpresso#379](https://github.com/dynamicexpresso/DynamicExpresso/pull/379): parse exponents in `float` and `decimal` literals such as `1e3f` and `2.5e-3M`, and `.5d`, like C#
 - [fallahn/tmxlite#196](https://github.com/fallahn/tmxlite/pull/196): work out a tileset's columns from the image width like Tiled when the `columns` attribute is missing, so maps saved by Tiled 0.15 or older no longer crash with a division by zero
+- [perpetualKid/GetText.NET#66](https://github.com/perpetualKid/GetText.NET/pull/66): the extractor escapes an interpolation's format clause like the rest of the message id, so `$@"{time:hh\:mm}"` no longer writes an invalid `\:` escape that `msgfmt` rejects
 
 </details>
 
@@ -179,7 +180,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 83 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 84 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
