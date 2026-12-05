@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-88 merged pull requests, including:
+89 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -72,7 +72,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703): a Range request skips the ranges that start past the end of the content and answers 206 with the rest, as RFC 9110 says, instead of rejecting the whole set with 416
 
 <details>
-<summary>82 more</summary>
+<summary>83 more</summary>
 
 - [melonjs/melonJS#1759](https://github.com/melonjs/melonJS/pull/1759): place tile objects on isometric maps where Tiled draws them
 - [melonjs/melonJS#1766](https://github.com/melonjs/melonJS/pull/1766): project isometric collision shapes with the map tile ratio instead of a fixed 2:1
@@ -156,6 +156,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [perpetualKid/GetText.NET#67](https://github.com/perpetualKid/GetText.NET/pull/67): a `.mo` header with a quoted or dotted charset, such as `charset="utf-8"` or `charset=ANSI_X3.4-1968`, is honored, instead of the quoted one being ignored and the file decoded as UTF-8, or the dotted one cut short and the catalog failing to load
 - [adamhathcock/sharpcompress#1521](https://github.com/adamhathcock/sharpcompress/pull/1521): a zip entry's Info-ZIP Unicode Path field is used only when its CRC matches the entry name, so an entry renamed by another tool keeps its new name and a truncated field no longer throws while the headers are read
 - [NLog/NLog#6392](https://github.com/NLog/NLog/pull/6392): `${url-encode}` encodes a character outside the BMP, such as an emoji, as one UTF-8 sequence instead of two replacement characters
+- [adamhathcock/sharpcompress#1522](https://github.com/adamhathcock/sharpcompress/pull/1522): the USTAR tar writer fills the full 155 byte prefix and 100 byte name fields, so names that fit exactly no longer throw `InvalidFormatException`
 
 </details>
 
@@ -184,7 +185,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 88 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 89 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
