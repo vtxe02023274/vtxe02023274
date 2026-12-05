@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-85 merged pull requests, including:
+86 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -72,7 +72,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703): a Range request skips the ranges that start past the end of the content and answers 206 with the rest, as RFC 9110 says, instead of rejecting the whole set with 416
 
 <details>
-<summary>79 more</summary>
+<summary>80 more</summary>
 
 - [melonjs/melonJS#1759](https://github.com/melonjs/melonJS/pull/1759): place tile objects on isometric maps where Tiled draws them
 - [melonjs/melonJS#1766](https://github.com/melonjs/melonJS/pull/1766): project isometric collision shapes with the map tile ratio instead of a fixed 2:1
@@ -153,6 +153,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [fallahn/tmxlite#196](https://github.com/fallahn/tmxlite/pull/196): work out a tileset's columns from the image width like Tiled when the `columns` attribute is missing, so maps saved by Tiled 0.15 or older no longer crash with a division by zero
 - [perpetualKid/GetText.NET#66](https://github.com/perpetualKid/GetText.NET/pull/66): the extractor escapes an interpolation's format clause like the rest of the message id, so `$@"{time:hh\:mm}"` no longer writes an invalid `\:` escape that `msgfmt` rejects
 - [yhirose/cpp-httplib#2708](https://github.com/yhirose/cpp-httplib/pull/2708): a redirect to the same host in different letter case (`localhost` to `LOCALHOST`) counts as the same origin, so the client's auth and `Cookie` headers are kept instead of being stripped as for a cross-host redirect
+- [perpetualKid/GetText.NET#67](https://github.com/perpetualKid/GetText.NET/pull/67): a `.mo` header with a quoted or dotted charset, such as `charset="utf-8"` or `charset=ANSI_X3.4-1968`, is honored, instead of the quoted one being ignored and the file decoded as UTF-8, or the dotted one cut short and the catalog failing to load
 
 </details>
 
@@ -181,7 +182,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 85 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 86 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
