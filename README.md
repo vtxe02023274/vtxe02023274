@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-96 merged pull requests, including:
+99 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -72,7 +72,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703): a Range request skips the ranges that start past the end of the content and answers 206 with the rest, as RFC 9110 says, instead of rejecting the whole set with 416
 
 <details>
-<summary>90 more</summary>
+<summary>93 more</summary>
 
 - [melonjs/melonJS#1759](https://github.com/melonjs/melonJS/pull/1759): place tile objects on isometric maps where Tiled draws them
 - [melonjs/melonJS#1766](https://github.com/melonjs/melonJS/pull/1766): project isometric collision shapes with the map tile ratio instead of a fixed 2:1
@@ -164,6 +164,9 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [fallahn/tmxlite#197](https://github.com/fallahn/tmxlite/pull/197): reloading a `Map` resets its version, class, infinite flag and parallax origin, so a finite map loaded after an infinite one no longer looks for its tiles in chunks
 - [pmndrs/drei#2900](https://github.com/pmndrs/drei/pull/2900): `Bounds` frames perspective cameras with `tan` instead of `atan` of the half field of view, so fitted objects sit at the distance `margin` asks for instead of 13% to 32% further away (landed in v11 via #2917)
 - [perpetualKid/GetText.NET#68](https://github.com/perpetualKid/GetText.NET/pull/68): the built-in Macedonian plural rule uses `n % 100 != 11`, so 111, 211 and 1011 pick the plural form as CLDR says instead of the singular
+- [adamhathcock/sharpcompress#1524](https://github.com/adamhathcock/sharpcompress/pull/1524): an empty pax `path=` or `linkpath=` deletes the field as POSIX says, instead of an empty name that ended the archive early and dropped the remaining entries
+- [perpetualKid/GetText.NET#69](https://github.com/perpetualKid/GetText.NET/pull/69): a repeated MO header field keeps its first value, like GNU gettext, instead of throwing and leaving the whole catalog unloaded
+- [phaserjs/phaser#7440](https://github.com/phaserjs/phaser/pull/7440): Tiled GIDs on hexagonal maps have the 120 degree rotation bit cleared, so a rotated tile no longer turns into a huge index that throws on load
 
 </details>
 
@@ -192,7 +195,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 96 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 99 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
