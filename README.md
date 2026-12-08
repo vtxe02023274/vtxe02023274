@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-103 merged pull requests, including:
+105 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -72,7 +72,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703): a Range request skips the ranges that start past the end of the content and answers 206 with the rest, as RFC 9110 says, instead of rejecting the whole set with 416
 
 <details>
-<summary>97 more</summary>
+<summary>99 more</summary>
 
 - [melonjs/melonJS#1759](https://github.com/melonjs/melonJS/pull/1759): place tile objects on isometric maps where Tiled draws them
 - [melonjs/melonJS#1766](https://github.com/melonjs/melonJS/pull/1766): project isometric collision shapes with the map tile ratio instead of a fixed 2:1
@@ -171,6 +171,8 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [hadashiA/VYaml#210](https://github.com/hadashiA/VYaml/pull/210): inside a flow mapping, an implicit key and its `:` can sit on different lines, as YAML allows, instead of failing with "did not find expected ',' or '}'"
 - [fallahn/tmxlite#199](https://github.com/fallahn/tmxlite/pull/199): text objects with `halign="justify"` read as a new `Justify` alignment instead of falling back to left
 - [adamhathcock/sharpcompress#1527](https://github.com/adamhathcock/sharpcompress/pull/1527): zip DOS times outside 1980 to 2107 are clamped to that range, instead of wrapping so a 1970 file read back as 2098
+- [scriban/scriban#696](https://github.com/scriban/scriban/pull/696): `string.truncatewords` returns text with no more words than the count unchanged, and leading whitespace no longer counts as an empty first word
+- [xoofx/SharpYaml#186](https://github.com/xoofx/SharpYaml/pull/186): only a plain `<<` is read as a merge key, so a quoted `'<<'` key binds as text, and a `<<` key is written quoted so it round-trips
 
 </details>
 
@@ -199,7 +201,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 103 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 105 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
