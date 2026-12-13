@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-120 merged pull requests, including:
+121 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -188,6 +188,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [libtcod/libtcod#213](https://github.com/libtcod/libtcod/pull/213): `TCOD_color_alpha_blend` leaves the destination unchanged when both colors are fully transparent, so rendering a console with a transparent background to an image no longer crashes on an integer division by zero
 - [melonjs/melonJS#1942](https://github.com/melonjs/melonJS/pull/1942): Tiled text objects are aligned inside their box like Tiled draws them, so centered, right, middle and bottom text no longer lands on the box edge or above it, and wrapped text wraps at the box width
 - [yhirose/cpp-httplib#2725](https://github.com/yhirose/cpp-httplib/pull/2725): a redirect to a network-path `Location` without a port (`//example.com/next`) goes to the scheme's default port, as RFC 3986 says, instead of keeping the port of the original server
+- [adams85/acornima#61](https://github.com/adams85/acornima/pull/61): `\b` and `\B` in regexps converted to .NET use the JavaScript word characters, so word boundaries next to `İ` (U+0130) match like they do in JavaScript
 
 </details>
 
@@ -216,7 +217,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 120 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 121 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
