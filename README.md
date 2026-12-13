@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-115 merged pull requests, including:
+116 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -72,7 +72,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [yhirose/cpp-httplib#2703](https://github.com/yhirose/cpp-httplib/pull/2703): a Range request skips the ranges that start past the end of the content and answers 206 with the rest, as RFC 9110 says, instead of rejecting the whole set with 416
 
 <details>
-<summary>109 more</summary>
+<summary>110 more</summary>
 
 - [melonjs/melonJS#1759](https://github.com/melonjs/melonJS/pull/1759): place tile objects on isometric maps where Tiled draws them
 - [melonjs/melonJS#1766](https://github.com/melonjs/melonJS/pull/1766): project isometric collision shapes with the map tile ratio instead of a fixed 2:1
@@ -183,6 +183,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [dynamicexpresso/DynamicExpresso#382](https://github.com/dynamicexpresso/DynamicExpresso/pull/382): the bitwise operators `&`, `|` and `^` promote integer operands of different sizes like C#, so `5 & 3L` and `(int?)5 & 3L` parse instead of throwing, and `(byte)3 & (byte)5` is `int`
 - [libtcod/libtcod#211](https://github.com/libtcod/libtcod/pull/211): the inverse Gaussian random ranges sort reversed bounds first, so a min greater than max no longer clamps every result to one end
 - [nissl-lab/npoi#1979](https://github.com/nissl-lab/npoi/pull/1979): FACTDOUBLE returns correct results beyond the `long` range and `#NUM!` above 300 like Excel, instead of overflowing or crashing with a stack overflow on large inputs
+- [libtcod/libtcod#213](https://github.com/libtcod/libtcod/pull/213): `TCOD_color_alpha_blend` leaves the destination unchanged when both colors are fully transparent, so rendering a console with a transparent background to an image no longer crashes on an integer division by zero
 
 </details>
 
@@ -211,7 +212,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 115 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 116 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
