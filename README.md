@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-125 merged pull requests, including:
+126 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -193,6 +193,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [adamhathcock/sharpcompress#1530](https://github.com/adamhathcock/sharpcompress/pull/1530): gzip files written with a local `LastModified`, or with no time set, store the modification time as UTC, so `gzip -lv` no longer shows it hours off
 - [melonjs/melonJS#1944](https://github.com/melonjs/melonJS/pull/1944): Tiled text objects from TMX maps are drawn bold or italic when set, since `bold="1"` and `italic="1"` are now read as true
 - [libtcod/libtcod#215](https://github.com/libtcod/libtcod/pull/215): a dice string without a `d`, such as `"5"`, no longer crashes the parser by writing through a null pointer, and `TCOD_random_dice_new` no longer reads past the end of the string
+- [libtcod/libtcod#216](https://github.com/libtcod/libtcod/pull/216): `TCOD_heightmap_kernel_transform` keeps a cell's value when its kernel weights add up to zero, such as when every neighbor is outside the map, instead of writing NaN
 
 </details>
 
@@ -221,7 +222,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 125 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 126 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
