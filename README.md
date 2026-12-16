@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-132 merged pull requests, including:
+133 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -200,6 +200,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [NLog/NLog#6408](https://github.com/NLog/NLog/pull/6408): a `JsonArrayLayout` nested inside another `JsonArrayLayout` is written as a JSON array instead of a quoted, escaped string
 - [hadashiA/VYaml#215](https://github.com/hadashiA/VYaml/pull/215): a single pair inside a flow sequence accepts an empty key and a JSON-like key followed directly by `:`, so `[ : v ]` and `[ {JSON: like}:adjacent ]` parse instead of failing
 - [melonjs/melonJS#1953](https://github.com/melonjs/melonJS/pull/1953): Tiled object and group layers with opacity 0 stay invisible instead of drawing fully opaque, and TMX groups with `visible="1"` are shown
+- [dynamicexpresso/DynamicExpresso#386](https://github.com/dynamicexpresso/DynamicExpresso/pull/386): a lambda body ends after the comma of a multi-dimensional indexer only when the brackets are closed, so `g => g[1, 1]` parses instead of throwing
 
 </details>
 
@@ -228,7 +229,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 132 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 133 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
