@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-135 merged pull requests, including:
+136 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -203,6 +203,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [dynamicexpresso/DynamicExpresso#386](https://github.com/dynamicexpresso/DynamicExpresso/pull/386): a lambda body ends after the comma of a multi-dimensional indexer only when the brackets are closed, so `g => g[1, 1]` parses instead of throwing
 - [fallahn/tmxlite#201](https://github.com/fallahn/tmxlite/pull/201): a Tiled color property saved without a color (`value=""`) is read as transparent black instead of logging an invalid color error
 - [RevenantX/LiteNetLib#629](https://github.com/RevenantX/LiteNetLib/pull/629): NetSerializer writes a null nested-class property or array/list element as a new instance from the registered constructor, so the reader no longer reads every following field from shifted bytes and `Write` no longer throws on a null element
+- [mapeditor/rs-tiled#377](https://github.com/mapeditor/rs-tiled/pull/377): a color property saved without a color (`value=""`) is read as opaque black, matching Tiled, instead of failing to load the map
 
 </details>
 
@@ -231,7 +232,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 135 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 136 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
