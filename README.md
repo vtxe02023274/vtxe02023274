@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-139 merged pull requests, including:
+140 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -207,6 +207,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [Hexagon/croner-rust#106](https://github.com/Hexagon/croner-rust/pull/106): cron descriptions with both day of month and day of week set read "if it is also one of: Monday and Friday" in AND mode, and "on day 1 and 15, and on Friday" instead of an ambiguous "or" in OR mode
 - [dynamicexpresso/DynamicExpresso#387](https://github.com/dynamicexpresso/DynamicExpresso/pull/387): a lambda body that creates a generic type, such as `x => new Dictionary<string, int>()`, no longer ends at the comma inside the type arguments, so it parses instead of throwing
 - [melonjs/melonJS#1960](https://github.com/melonjs/melonJS/pull/1960): Tiled color and file properties left unset (`value=""`) are read as an empty string instead of `true`
+- [RevenantX/LiteNetLib#634](https://github.com/RevenantX/LiteNetLib/pull/634): NetSerializer reads a struct field into a new value for each packet, so fields that `Deserialize` skips no longer keep the previous packet's data
 
 </details>
 
@@ -235,7 +236,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 139 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 140 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
