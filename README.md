@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-145 merged pull requests, including:
+146 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -209,6 +209,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [dynamicexpresso/DynamicExpresso#387](https://github.com/dynamicexpresso/DynamicExpresso/pull/387): a lambda body that creates a generic type, such as `x => new Dictionary<string, int>()`, no longer ends at the comma inside the type arguments, so it parses instead of throwing
 - [dynamicexpresso/DynamicExpresso#388](https://github.com/dynamicexpresso/DynamicExpresso/pull/388): array initializer elements convert to the element type like in C#, so `new long[] { 1, 2 }`, `new object[] { 1, "a" }` and `new int?[] { 1, null }` evaluate instead of failing with `Invalid Operation`
 - [libtcod/libtcod#218](https://github.com/libtcod/libtcod/pull/218): `TCOD_zip_get_data` and `TCODZip::getData` skip the rest of a stored block when it is longer than the requested size, as documented, so the next read no longer picks up the leftover bytes
+- [dynamicexpresso/DynamicExpresso#389](https://github.com/dynamicexpresso/DynamicExpresso/pull/389): enum operands support the C# comparison, `^`, addition and subtraction operators, so `DayOfWeek.Monday < DayOfWeek.Friday` and `DayOfWeek.Monday + 1` evaluate instead of failing with `Invalid Operation`
 - [melonjs/melonJS#1960](https://github.com/melonjs/melonJS/pull/1960): Tiled color and file properties left unset (`value=""`) are read as an empty string instead of `true`
 - [RevenantX/LiteNetLib#634](https://github.com/RevenantX/LiteNetLib/pull/634): NetSerializer reads a struct field into a new value for each packet, so fields that `Deserialize` skips no longer keep the previous packet's data
 - [Hexagon/croner-rust#110](https://github.com/Hexagon/croner-rust/pull/110): Swedish cron descriptions drop the comma before "och" in lists, call W days "vardagen", and drop "den" before an nth weekday
@@ -241,7 +242,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 145 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 146 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
