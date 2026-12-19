@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-152 merged pull requests, including:
+156 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -220,6 +220,10 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [yhirose/cpp-httplib#2735](https://github.com/yhirose/cpp-httplib/pull/2735): `WebSocketClient::connect()` with no read timeout set waits for the upgrade response only up to the connection timeout, as documented, instead of blocking until the server closes the socket
 - [adamhathcock/sharpcompress#1548](https://github.com/adamhathcock/sharpcompress/pull/1548): `TarWriter` throws when the source stream ends before the entry size it declared, instead of padding short and letting the next entry vanish into the previous one's data
 - [melonjs/melonJS#1966](https://github.com/melonjs/melonJS/pull/1966): Tiled gids with the hexagonal 120° rotation flag set have it cleared, so they load the right tile instead of warning about the cell capacity or throwing no matching tileset found
+- [xoofx/SharpYaml#194](https://github.com/xoofx/SharpYaml/pull/194): a `char` that would read back as a null or a number, such as `~` or `7`, is written quoted so it round-trips
+- [xoofx/Tomlyn#148](https://github.com/xoofx/Tomlyn/pull/148): date-times with more than seven fractional second digits are truncated as the TOML spec says, instead of failing to parse
+- [xoofx/markdig#1001](https://github.com/xoofx/markdig/pull/1001): an ordered list marker indented 4 columns no longer opens a sibling item, matching CommonMark
+- [scriban/scriban#701](https://github.com/scriban/scriban/pull/701): `string.starts_with` and `string.ends_with` compare ordinally like `string.contains`, so results no longer depend on the machine's culture
 
 </details>
 
@@ -248,7 +252,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 152 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 156 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
