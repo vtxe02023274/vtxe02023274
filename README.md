@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-149 merged pull requests, including:
+150 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -217,6 +217,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [nissl-lab/npoi#1988](https://github.com/nissl-lab/npoi/pull/1988): EOMONTH, WORKDAY, NETWORKDAYS and YEARFRAC match Excel for out-of-range dates and text dates before 1900, returning `#NUM!` or `#VALUE!` instead of wrong dates or an exception, and a holiday listed twice is no longer subtracted twice
 - [mapeditor/rs-tiled#378](https://github.com/mapeditor/rs-tiled/pull/378): JSON maps with an image layer that has no image load with no image, instead of failing to parse
 - [sveinungf/spreadcheetah#198](https://github.com/sveinungf/spreadcheetah/pull/198): list-value data validation doubles double quotes inside values, so a value like `say "hi"` no longer breaks the dropdown formula
+- [yhirose/cpp-httplib#2735](https://github.com/yhirose/cpp-httplib/pull/2735): `WebSocketClient::connect()` with no read timeout set waits for the upgrade response only up to the connection timeout, as documented, instead of blocking until the server closes the socket
 
 </details>
 
@@ -245,7 +246,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 149 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 150 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
