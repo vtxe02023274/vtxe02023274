@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-159 merged pull requests, including:
+160 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -227,6 +227,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [xoofx/markdig#1012](https://github.com/xoofx/markdig/pull/1012): a tab that starts exactly at the content column of an indented code block inside a quote or list item stays a tab, matching CommonMark
 - [scriban/scriban#705](https://github.com/scriban/scriban/pull/705): `string.slice` returns an empty string for a negative length or a start before the string, instead of throwing or keeping characters
 - [nissl-lab/npoi#1989](https://github.com/nissl-lab/npoi/pull/1989): `WORKDAY.INTL` accepts a seven-character weekend string such as `"0000011"` and an omitted weekend argument, like Excel, instead of misreading `"0000011"` as weekend number 11, returning `#NUM!` or throwing
+- [dynamicexpresso/DynamicExpresso#391](https://github.com/dynamicexpresso/DynamicExpresso/pull/391): `~` on an enum returns the enum type like C#, so `~DayOfWeek.Monday` is a `DayOfWeek` instead of an `int`
 
 </details>
 
@@ -255,7 +256,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 159 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 160 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
