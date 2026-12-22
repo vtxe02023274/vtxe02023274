@@ -62,7 +62,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 
 ### Open source contributions
 
-165 merged pull requests, including:
+166 merged pull requests, including:
 
 - [phaserjs/phaser#7404](https://github.com/phaserjs/phaser/pull/7404): `getTileAtWorldXY` on staggered maps returns the tile under the point; odd rows were one tile off and the top half of a tile often hit the row above
 - [pixijs/pixijs#12324](https://github.com/pixijs/pixijs/pull/12324): add a safariFontDelay option so HTMLText can skip the fixed 100ms font wait in Safari
@@ -231,6 +231,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 - [adamhathcock/sharpcompress#1557](https://github.com/adamhathcock/sharpcompress/pull/1557): `ZipArchive` opens zip files with data in front of them, such as self-extracting archives, instead of finding no entries or failing to locate the Zip64 header
 - [SamboyCoding/Tomlet#68](https://github.com/SamboyCoding/Tomlet/pull/68): a table header on the last line of a file with no trailing newline parses instead of throwing `TomlEndOfFileException`
 - [sveinungf/spreadcheetah#199](https://github.com/sveinungf/spreadcheetah/pull/199): text that only looks like an `_xHHHH_` escape is written with `_x005F_`, so Excel shows `file_x0020_name.txt` as entered instead of `file name.txt`
+- [zzzprojects/html-agility-pack#614](https://github.com/zzzprojects/html-agility-pack/pull/614): `HtmlEntity.DeEntitize` decodes numeric entities above U+FFFF, so `&#128077;` becomes an emoji instead of staying as written
 - [dynamicexpresso/DynamicExpresso#392](https://github.com/dynamicexpresso/DynamicExpresso/pull/392): overloads that differ only by optional parameters resolve like C#, so `TimeSpan.FromSeconds(5)` works on .NET 9+ instead of failing as ambiguous
 - [dynamicexpresso/DynamicExpresso#391](https://github.com/dynamicexpresso/DynamicExpresso/pull/391): `~` on an enum returns the enum type like C#, so `~DayOfWeek.Monday` is a `DayOfWeek` instead of an `int`
 
@@ -261,7 +262,7 @@ View Aseprite files and export sprite sheets, GIFs per tag, scaled and per layer
 | [isotiles](https://github.com/vtxe02023274/isotiles) | 網頁版等角與交錯式地圖編輯器，讀寫 Tiled 地圖（[線上試用](https://vtxe02023274.github.io/isotiles/)） |
 | [aseview](https://github.com/vtxe02023274/aseview) | Aseprite 檢視與匯出 sprite sheet、GIF，網頁與命令列都能用（[線上試用](https://vtxe02023274.github.io/aseview/)） |
 
-其他作品：fntview、tiledcheck（說明見上方英文區）。已有 165 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
+其他作品：fntview、tiledcheck（說明見上方英文區）。已有 166 個 PR 合併進 Phaser、PixiJS、ImHex、NLog、cpp-httplib 等開源專案。
 
 <div align="center">
 <sub>如果有幫到你，歡迎點個星星 · If something here helps you, a star is always appreciated</sub>
